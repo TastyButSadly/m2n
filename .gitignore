@@ -1,0 +1,6 @@
+plots/
+__pycache__/
+movement.egg-info/
+
+*.pvd
+*.vtu
